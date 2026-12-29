@@ -14,3 +14,8 @@ HBnB is a complete web application that includes:
 
 - **part1**: Console and storage engine implementation
 - **part2**: Web interface and API development
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
