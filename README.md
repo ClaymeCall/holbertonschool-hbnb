@@ -17,5 +17,13 @@ HBnB is a complete web application that includes:
 
 ## AI Usage Disclosure
 
-This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+AI usage varies among project members.
+
+| Member | AI usage |
+| --- | --- |
+| Clement | None |
+| Nicolas | AI-assisted |
+| Louis | AI-assisted |
+| David | Vibe coded |
+
 
